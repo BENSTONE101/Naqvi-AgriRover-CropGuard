@@ -1,0 +1,40 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>CropGuard AI — Precision Spray Report</title>
+<style>
+body { font-family: Segoe UI, Arial, sans-serif; background:#0f172a; color:#e2e8f0; margin:32px; }
+h1 { color:#38bdf8; margin-bottom:4px; }
+.meta { color:#94a3b8; margin-bottom:20px; }
+.cards { display:flex; gap:16px; margin-bottom:20px; flex-wrap:wrap; }
+.card { background:#1e293b; padding:16px 22px; border-radius:10px; min-width:155px; border:1px solid #334155; }
+.val { font-size:26px; font-weight:700; color:#f8fafc; }
+.lbl { font-size:12px; color:#94a3b8; text-transform:uppercase; }
+.bars { background:#1e293b; padding:16px 20px; border-radius:10px; border:1px solid #334155; margin-bottom:22px; }
+.bar-row { margin-bottom:8px; font-size:13px; }
+.bar-bg { background:#0f172a; height:10px; border-radius:5px; overflow:hidden; margin-top:3px; }
+.bar-fg { height:100%; border-radius:5px; }
+table { width:100%; border-collapse:collapse; background:#1e293b; border-radius:10px; overflow:hidden; }
+th, td { padding:10px 14px; text-align:left; border-bottom:1px solid #334155; font-size:13px; }
+th { background:#0b1220; color:#cbd5e1; }
+.badge { padding:3px 9px; border-radius:99px; color:#fff; font-weight:700; font-size:12px; }
+</style></head><body>
+<h1>CropGuard AI v2 — Precision Pesticide Spray Report</h1>
+<div class="meta">Source: sample_leaves_demo.mp4 | Generated: 2026-12-06 21:21:34</div>
+<div class="cards">
+  <div class="card"><div class="lbl">Frames / Images</div><div class="val">252</div></div>
+  <div class="card"><div class="lbl">Healthy Targets</div><div class="val">39</div></div>
+  <div class="card"><div class="lbl">Sprayed Targets</div><div class="val">175</div></div>
+  <div class="card"><div class="lbl">Chemical Saved</div><div class="val" style="color:#10b981">30.6%</div></div>
+  <div class="card"><div class="lbl">Spray Events</div><div class="val">8</div></div>
+</div>
+<div class="bars"><div class='bar-row'><span>NO SPRAY (29.8%)</span><div class='bar-bg'><div class='bar-fg' style='width:29.8%;background:#10B981'></div></div></div><div class='bar-row'><span>SPRAY 1 (13.9%)</span><div class='bar-bg'><div class='bar-fg' style='width:13.9%;background:#3B82F6'></div></div></div><div class='bar-row'><span>SPRAY 2 (14.3%)</span><div class='bar-bg'><div class='bar-fg' style='width:14.3%;background:#F59E0B'></div></div></div><div class='bar-row'><span>SPRAY 3 (28.6%)</span><div class='bar-bg'><div class='bar-fg' style='width:28.6%;background:#A855F7'></div></div></div><div class='bar-row'><span>SPRAY 4 (13.5%)</span><div class='bar-bg'><div class='bar-fg' style='width:13.5%;background:#EF4444'></div></div></div></div>
+<table><thead><tr>
+  <th>Time / File</th><th>Diagnosis</th><th>Conf.</th><th>Severity</th><th>Channel</th><th>Pesticide</th><th>Rate</th>
+</tr></thead><tbody><tr><td>2.00s</td><td>Tomato — Late Blight</td><td>78.7%</td><td>Mild (10%)</td><td><span class='badge' style='background:#3B82F6'>SPRAY 1</span></td><td>Mancozeb 75% WP / Azoxystrobin</td><td>Light Precision Mist (0.7x pulse)</td></tr>
+<tr><td>3.65s</td><td>Bell Pepper — Bacterial Spot</td><td>55.1%</td><td>Moderate (27%)</td><td><span class='badge' style='background:#3B82F6'>SPRAY 1</span></td><td>Mancozeb 75% WP / Azoxystrobin</td><td>Standard Targeted Spray (1.0x pulse)</td></tr>
+<tr><td>3.75s</td><td>Bell Pepper — Bacterial Spot</td><td>76.0%</td><td>Moderate (29%)</td><td><span class='badge' style='background:#F59E0B'>SPRAY 2</span></td><td>Copper Hydroxide / Copper Oxychloride</td><td>Standard Targeted Spray (1.0x pulse)</td></tr>
+<tr><td>5.45s</td><td>Apple — Powdery Mildew</td><td>56.0%</td><td>Moderate (28%)</td><td><span class='badge' style='background:#F59E0B'>SPRAY 2</span></td><td>Copper Hydroxide / Copper Oxychloride</td><td>Standard Targeted Spray (1.0x pulse)</td></tr>
+<tr><td>5.55s</td><td>Apple — Powdery Mildew</td><td>77.7%</td><td>Moderate (28%)</td><td><span class='badge' style='background:#A855F7'>SPRAY 3</span></td><td>Wettable Sulfur / Myclobutanil</td><td>Standard Targeted Spray (1.0x pulse)</td></tr>
+<tr><td>7.25s</td><td>Apple — Cedar Apple Rust</td><td>57.6%</td><td>Moderate (20%)</td><td><span class='badge' style='background:#A855F7'>SPRAY 3</span></td><td>Wettable Sulfur / Myclobutanil</td><td>Standard Targeted Spray (1.0x pulse)</td></tr>
+<tr><td>9.05s</td><td>Tomato — Two-Spotted Spider Mites</td><td>55.9%</td><td>Moderate (20%)</td><td><span class='badge' style='background:#A855F7'>SPRAY 3</span></td><td>Wettable Sulfur / Myclobutanil</td><td>Standard Targeted Spray (1.0x pulse)</td></tr>
+<tr><td>9.15s</td><td>Tomato — Two-Spotted Spider Mites</td><td>77.0%</td><td>Moderate (20%)</td><td><span class='badge' style='background:#EF4444'>SPRAY 4</span></td><td>Abamectin / Cold-Pressed Neem Oil</td><td>Standard Targeted Spray (1.0x pulse)</td></tr></tbody></table>
+</body></html>

@@ -1,0 +1,80 @@
+{
+  "version": "2.0",
+  "model_arch": "ConvNeXt-Tiny (IN22K) + EfficientNetV2-S (IN21K) Fused Ensemble (35/65)",
+  "img_size": 288,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "class_names": [
+    "Apple___Cedar_Rust",
+    "Apple___Healthy",
+    "Apple___Powdery_Mildew",
+    "Apple___Scab",
+    "Background___No_Leaf",
+    "Bell_Pepper___Bacterial_Spot",
+    "Bell_Pepper___Healthy",
+    "Corn___Gray_Leaf_Spot",
+    "Corn___Leaf_Blight",
+    "Corn___Rust",
+    "Grape___Black_Rot",
+    "Grape___Healthy",
+    "Other_Crops___Healthy",
+    "Potato___Early_Blight",
+    "Potato___Healthy",
+    "Potato___Late_Blight",
+    "Squash___Powdery_Mildew",
+    "Tomato___Bacterial_Spot",
+    "Tomato___Early_Blight",
+    "Tomato___Healthy",
+    "Tomato___Late_Blight",
+    "Tomato___Leaf_Mold",
+    "Tomato___Mosaic_Virus",
+    "Tomato___Septoria_Leaf_Spot",
+    "Tomato___Spider_Mites",
+    "Tomato___Target_Spot",
+    "Tomato___Yellow_Leaf_Curl_Virus"
+  ],
+  "has_background_class": true,
+  "metrics": {
+    "plantvillage_val_acc": 99.55,
+    "plantvillage_spray_acc": 99.65,
+    "wild_field_test_acc": 81.2,
+    "wild_field_spray_acc": 92.86,
+    "non_leaf_rejection_acc": 100.0,
+    "combined_acc": 98.25,
+    "combined_macro_f1": 92.94
+  },
+  "ablation": {
+    "v1 EfficientNet-B2 (IN1K Baseline)": {
+      "pv_acc": 99.77,
+      "wild_acc": 74.81,
+      "wild_spray_acc": 89.85,
+      "neg_acc": 0.0
+    },
+    "v2 ConvNeXt-Tiny (IN22K + BG Comp)": {
+      "pv_acc": 99.36,
+      "wild_acc": 79.7,
+      "wild_spray_acc": 92.11,
+      "neg_acc": 100.0
+    },
+    "v2 EfficientNetV2-S (IN21K + BG Comp)": {
+      "pv_acc": 99.48,
+      "wild_acc": 80.08,
+      "wild_spray_acc": 93.23,
+      "neg_acc": 100.0
+    },
+    "v2 Dual Ensemble (35/65 Fused)": {
+      "pv_acc": 99.55,
+      "wild_acc": 81.2,
+      "wild_spray_acc": 92.86,
+      "neg_acc": 100.0
+    }
+  }
+}

@@ -1,0 +1,394 @@
+{
+  "summary": {
+    "plantvillage_val_acc": 99.55,
+    "plantvillage_spray_acc": 99.65,
+    "wild_field_test_acc": 81.2,
+    "wild_field_spray_acc": 92.86,
+    "non_leaf_rejection_acc": 100.0,
+    "combined_acc": 98.25,
+    "combined_macro_f1": 92.94
+  },
+  "ablation": {
+    "v1 EfficientNet-B2 (IN1K Baseline)": {
+      "pv_acc": 99.77,
+      "wild_acc": 74.81,
+      "wild_spray_acc": 89.85,
+      "neg_acc": 0.0
+    },
+    "v2 ConvNeXt-Tiny (IN22K + BG Comp)": {
+      "pv_acc": 99.36,
+      "wild_acc": 79.7,
+      "wild_spray_acc": 92.11,
+      "neg_acc": 100.0
+    },
+    "v2 EfficientNetV2-S (IN21K + BG Comp)": {
+      "pv_acc": 99.48,
+      "wild_acc": 80.08,
+      "wild_spray_acc": 93.23,
+      "neg_acc": 100.0
+    },
+    "v2 Dual Ensemble (35/65 Fused)": {
+      "pv_acc": 99.55,
+      "wild_acc": 81.2,
+      "wild_spray_acc": 92.86,
+      "neg_acc": 100.0
+    }
+  },
+  "history_convnext": [
+    {
+      "epoch": 1,
+      "train_loss": 1.8562,
+      "pv_val_acc": 0.932,
+      "pv_spray_acc": 0.9736,
+      "wild_acc": 0.6917,
+      "wild_spray_acc": 0.8609,
+      "neg_acc": 1.0,
+      "score": 0.8042,
+      "sec": 287.2
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.1928,
+      "pv_val_acc": 0.9245,
+      "pv_spray_acc": 0.9642,
+      "wild_acc": 0.7105,
+      "wild_spray_acc": 0.8759,
+      "neg_acc": 1.0,
+      "score": 0.8316,
+      "sec": 109.7
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.1338,
+      "pv_val_acc": 0.9771,
+      "pv_spray_acc": 0.9861,
+      "wild_acc": 0.7331,
+      "wild_spray_acc": 0.8759,
+      "neg_acc": 1.0,
+      "score": 0.859,
+      "sec": 107.6
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.0329,
+      "pv_val_acc": 0.9868,
+      "pv_spray_acc": 0.9955,
+      "wild_acc": 0.782,
+      "wild_spray_acc": 0.8985,
+      "neg_acc": 1.0,
+      "score": 0.8865,
+      "sec": 107.2
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.9743,
+      "pv_val_acc": 0.9906,
+      "pv_spray_acc": 0.9955,
+      "wild_acc": 0.7669,
+      "wild_spray_acc": 0.8985,
+      "neg_acc": 1.0,
+      "score": 0.8812,
+      "sec": 107.7
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.9381,
+      "pv_val_acc": 0.9929,
+      "pv_spray_acc": 0.9961,
+      "wild_acc": 0.7632,
+      "wild_spray_acc": 0.9098,
+      "neg_acc": 1.0,
+      "score": 0.8825,
+      "sec": 107.6
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.93,
+      "pv_val_acc": 0.9945,
+      "pv_spray_acc": 0.9965,
+      "wild_acc": 0.782,
+      "wild_spray_acc": 0.9248,
+      "neg_acc": 1.0,
+      "score": 0.8935,
+      "sec": 107.9
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.8794,
+      "pv_val_acc": 0.9945,
+      "pv_spray_acc": 0.9974,
+      "wild_acc": 0.7782,
+      "wild_spray_acc": 0.9173,
+      "neg_acc": 1.0,
+      "score": 0.8905,
+      "sec": 107.4
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.8867,
+      "pv_val_acc": 0.9936,
+      "pv_spray_acc": 0.9958,
+      "wild_acc": 0.797,
+      "wild_spray_acc": 0.9211,
+      "neg_acc": 1.0,
+      "score": 0.8989,
+      "sec": 107.1
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.8487,
+      "pv_val_acc": 0.9939,
+      "pv_spray_acc": 0.9958,
+      "wild_acc": 0.7932,
+      "wild_spray_acc": 0.9173,
+      "neg_acc": 1.0,
+      "score": 0.8969,
+      "sec": 109.0
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.8446,
+      "pv_val_acc": 0.9948,
+      "pv_spray_acc": 0.9968,
+      "wild_acc": 0.7707,
+      "wild_spray_acc": 0.906,
+      "neg_acc": 1.0,
+      "score": 0.8855,
+      "sec": 108.0
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.7987,
+      "pv_val_acc": 0.9971,
+      "pv_spray_acc": 0.9984,
+      "wild_acc": 0.7707,
+      "wild_spray_acc": 0.9098,
+      "neg_acc": 1.0,
+      "score": 0.8867,
+      "sec": 108.5
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.799,
+      "pv_val_acc": 0.9971,
+      "pv_spray_acc": 0.999,
+      "wild_acc": 0.7707,
+      "wild_spray_acc": 0.9098,
+      "neg_acc": 1.0,
+      "score": 0.8866,
+      "sec": 108.2
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.8278,
+      "pv_val_acc": 0.9971,
+      "pv_spray_acc": 0.9987,
+      "wild_acc": 0.782,
+      "wild_spray_acc": 0.9173,
+      "neg_acc": 1.0,
+      "score": 0.8927,
+      "sec": 109.1
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.8088,
+      "pv_val_acc": 0.9971,
+      "pv_spray_acc": 0.999,
+      "wild_acc": 0.7707,
+      "wild_spray_acc": 0.906,
+      "neg_acc": 1.0,
+      "score": 0.8859,
+      "sec": 106.9
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.7978,
+      "pv_val_acc": 0.9971,
+      "pv_spray_acc": 0.999,
+      "wild_acc": 0.7857,
+      "wild_spray_acc": 0.9173,
+      "neg_acc": 1.0,
+      "score": 0.8943,
+      "sec": 108.1
+    }
+  ],
+  "history_effnetv2": [
+    {
+      "epoch": 1,
+      "train_loss": 2.2041,
+      "pv_val_acc": 0.9081,
+      "pv_spray_acc": 0.9552,
+      "wild_acc": 0.6128,
+      "wild_spray_acc": 0.8647,
+      "neg_acc": 0.9964,
+      "score": 0.7673,
+      "sec": 129.2
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.2452,
+      "pv_val_acc": 0.9626,
+      "pv_spray_acc": 0.9826,
+      "wild_acc": 0.7143,
+      "wild_spray_acc": 0.8985,
+      "neg_acc": 1.0,
+      "score": 0.8495,
+      "sec": 119.5
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.1229,
+      "pv_val_acc": 0.9694,
+      "pv_spray_acc": 0.9816,
+      "wild_acc": 0.7293,
+      "wild_spray_acc": 0.891,
+      "neg_acc": 1.0,
+      "score": 0.8587,
+      "sec": 119.5
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.0547,
+      "pv_val_acc": 0.989,
+      "pv_spray_acc": 0.9923,
+      "wild_acc": 0.7707,
+      "wild_spray_acc": 0.9173,
+      "neg_acc": 1.0,
+      "score": 0.8858,
+      "sec": 119.3
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.0369,
+      "pv_val_acc": 0.991,
+      "pv_spray_acc": 0.9942,
+      "wild_acc": 0.7481,
+      "wild_spray_acc": 0.9098,
+      "neg_acc": 0.9964,
+      "score": 0.8752,
+      "sec": 121.1
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.9879,
+      "pv_val_acc": 0.9948,
+      "pv_spray_acc": 0.9968,
+      "wild_acc": 0.8008,
+      "wild_spray_acc": 0.9323,
+      "neg_acc": 1.0,
+      "score": 0.9027,
+      "sec": 119.7
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.9435,
+      "pv_val_acc": 0.9952,
+      "pv_spray_acc": 0.9965,
+      "wild_acc": 0.7669,
+      "wild_spray_acc": 0.9173,
+      "neg_acc": 1.0,
+      "score": 0.886,
+      "sec": 120.9
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.9267,
+      "pv_val_acc": 0.9939,
+      "pv_spray_acc": 0.9965,
+      "wild_acc": 0.7857,
+      "wild_spray_acc": 0.9211,
+      "neg_acc": 1.0,
+      "score": 0.8941,
+      "sec": 133.1
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.9019,
+      "pv_val_acc": 0.9958,
+      "pv_spray_acc": 0.9968,
+      "wild_acc": 0.7857,
+      "wild_spray_acc": 0.9135,
+      "neg_acc": 1.0,
+      "score": 0.8933,
+      "sec": 128.4
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.9212,
+      "pv_val_acc": 0.9968,
+      "pv_spray_acc": 0.9974,
+      "wild_acc": 0.7857,
+      "wild_spray_acc": 0.9173,
+      "neg_acc": 1.0,
+      "score": 0.8944,
+      "sec": 129.0
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.8612,
+      "pv_val_acc": 0.9965,
+      "pv_spray_acc": 0.9974,
+      "wild_acc": 0.7895,
+      "wild_spray_acc": 0.9135,
+      "neg_acc": 1.0,
+      "score": 0.895,
+      "sec": 128.0
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.8828,
+      "pv_val_acc": 0.9961,
+      "pv_spray_acc": 0.9971,
+      "wild_acc": 0.7519,
+      "wild_spray_acc": 0.9098,
+      "neg_acc": 1.0,
+      "score": 0.8785,
+      "sec": 120.3
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.8495,
+      "pv_val_acc": 0.9965,
+      "pv_spray_acc": 0.9971,
+      "wild_acc": 0.7556,
+      "wild_spray_acc": 0.906,
+      "neg_acc": 1.0,
+      "score": 0.8796,
+      "sec": 117.9
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.8613,
+      "pv_val_acc": 0.9968,
+      "pv_spray_acc": 0.9974,
+      "wild_acc": 0.7594,
+      "wild_spray_acc": 0.8985,
+      "neg_acc": 1.0,
+      "score": 0.8798,
+      "sec": 119.8
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.8111,
+      "pv_val_acc": 0.9977,
+      "pv_spray_acc": 0.9984,
+      "wild_acc": 0.7669,
+      "wild_spray_acc": 0.906,
+      "neg_acc": 1.0,
+      "score": 0.8846,
+      "sec": 117.2
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.8615,
+      "pv_val_acc": 0.9974,
+      "pv_spray_acc": 0.9981,
+      "wild_acc": 0.7632,
+      "wild_spray_acc": 0.9023,
+      "neg_acc": 1.0,
+      "score": 0.8823,
+      "sec": 119.1
+    }
+  ],
+  "report": "                                   precision    recall  f1-score   support\n\n         Apple \u2014 Cedar Apple Rust       0.91      1.00      0.95        20\n                  Apple \u2014 Healthy       0.95      0.95      0.95        19\n           Apple \u2014 Powdery Mildew       1.00      1.00      1.00        10\n               Apple \u2014 Apple Scab       1.00      0.80      0.89        10\n No Leaf \u2014 Background / Non-Plant       1.00      1.00      1.00       280\n     Bell Pepper \u2014 Bacterial Spot       0.98      0.99      0.98       159\n            Bell Pepper \u2014 Healthy       0.99      0.99      0.99       230\n            Corn \u2014 Gray Leaf Spot       0.12      0.25      0.17         4\n      Corn \u2014 Northern Leaf Blight       0.62      0.42      0.50        12\n               Corn \u2014 Common Rust       1.00      1.00      1.00        10\n                Grape \u2014 Black Rot       0.89      1.00      0.94         8\n                  Grape \u2014 Healthy       1.00      1.00      1.00        12\n              Crop Leaf \u2014 Healthy       0.96      0.94      0.95        53\n            Potato \u2014 Early Blight       0.97      0.97      0.97       158\n                 Potato \u2014 Healthy       1.00      1.00      1.00        23\n             Potato \u2014 Late Blight       0.97      0.97      0.97       158\n          Squash \u2014 Powdery Mildew       1.00      1.00      1.00         6\n          Tomato \u2014 Bacterial Spot       0.98      0.98      0.98       329\n            Tomato \u2014 Early Blight       0.98      0.99      0.98       159\n                 Tomato \u2014 Healthy       1.00      0.99      0.99       247\n             Tomato \u2014 Late Blight       1.00      0.98      0.99       297\n               Tomato \u2014 Leaf Mold       0.96      0.99      0.98       149\n            Tomato \u2014 Mosaic Virus       0.98      0.92      0.95        66\n      Tomato \u2014 Septoria Leaf Spot       0.98      1.00      0.99       277\nTomato \u2014 Two-Spotted Spider Mites       0.99      1.00      0.99       252\n             Tomato \u2014 Target Spot       0.99      0.99      0.99       211\n  Tomato \u2014 Yellow Leaf Curl Virus       1.00      0.99      0.99       488\n\n                         accuracy                           0.98      3647\n                        macro avg       0.93      0.93      0.93      3647\n                     weighted avg       0.98      0.98      0.98      3647\n"
+}
