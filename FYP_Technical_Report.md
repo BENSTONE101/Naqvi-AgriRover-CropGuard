@@ -1,4 +1,10 @@
-# CropGuard AI v2 — FYP Technical Summary & Defense Guide
+# AgriRover (CropGuard AI v2) — FYP Technical Summary & Defense Guide
+
+- **Project Title:** *AgriRover: An Intelligent Autonomous Agricultural Robot for Crop Disease Detection and Precision Spraying*
+- **Team Members:** Syed Ali Raza Naqvi (`BENSTONE101`), Samiullah, Syed Shaftain Ali Kazmi
+- **Main Supervisor:** Dr. Ali Qureshi
+- **Program:** BS Intelligent Systems and Robotics (Session Fall 2023) — Ongoing
+- **Department & University:** Department of Information & Communication Engineering, The Islamia University of Bahawalpur
 
 ## 1. System Overview
 **CropGuard AI** is a real-time precision agriculture system that detects **26 crop-leaf disease/healthy classes** (plus a dedicated **27th `Background / Non-Plant` safety class**) from live cameras, phone screens, uploaded field videos, or batch leaf photos, and automatically selects the exact **Precision Pesticide Spray Channel (`SPRAY 1`–`SPRAY 4` or `NO SPRAY`)** along with variable-rate dosage control.

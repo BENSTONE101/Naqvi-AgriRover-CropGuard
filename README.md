@@ -1,8 +1,20 @@
 # NAQVI AgriRover — CropGuard AI Precision Crop Disease Detection
 
-An end-to-end **computer vision & precision agriculture** system designed for autonomous agricultural rovers (AgriRover). Trained across **PlantVillage**, **PlantDoc** real-world field images, and wild orchard imagery across **26 crop-disease classes + non-leaf background rejection**, mapped directly to **4 precision pesticide spray channels + Safe Standby (`NO SPRAY`)** with Arduino/ESP32 relay control.
+> **Final Year Project (FYP):** *AgriRover: An Intelligent Autonomous Agricultural Robot for Crop Disease Detection and Precision Spraying*
 
-**Author:** BENSTONE101 (SYED ALI RAZA NAQVI)
+An end-to-end **computer vision & precision agriculture** system developed for **AgriRover**. Trained across **PlantVillage**, **PlantDoc** real-world field images, and wild orchard imagery across **26 crop-disease classes + non-leaf background rejection**, mapped directly to **4 precision pesticide spray channels + Safe Standby (`NO SPRAY`)** with Arduino/ESP32 relay control.
+
+## Project Credits & Academic Details
+
+| Field | Details |
+|---|---|
+| **Project Title** | AgriRover: An Intelligent Autonomous Agricultural Robot for Crop Disease Detection and Precision Spraying |
+| **Status** | Ongoing (Final Year Project) |
+| **Team Members** | **Syed Ali Raza Naqvi** (`BENSTONE101`) · **Samiullah** · **Syed Shaftain Ali Kazmi** |
+| **Main Supervisor** | **Dr. Ali Qureshi** |
+| **Degree Program** | BS Intelligent Systems and Robotics (Session Fall 2023) |
+| **Department** | Department of Information & Communication Engineering |
+| **University** | The Islamia University of Bahawalpur |
 
 ---
 
